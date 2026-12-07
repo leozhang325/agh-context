@@ -1,0 +1,40 @@
+{
+  "name": "@leozhang325/context",
+  "version": "0.90.1",
+  "description": "A context insight and management plugin for Agnes, with a read-only context report tool.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs"
+  ],
+  "keywords": [
+    "agnes",
+    "plugin",
+    "context",
+    "token",
+    "insight"
+  ],
+  "author": "bowenliang123",
+  "license": "Apache-2.0",
+  "agnes": {
+    "plugins": [
+      {
+        "name": "agh-context",
+        "title": "Context",
+        "author": "bowenliang123",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  },
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  }
+}
